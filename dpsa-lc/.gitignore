@@ -1,0 +1,15 @@
+# MATLAB temporary and autosave files
+*.asv
+*.m~
+*.matlab_autosave
+*.mlx.autosave
+
+# MATLAB generated binaries
+*.mex*
+*.mexw*
+*.mexmaci*
+*.mexa64
+*.mexs64
+
+# Solver output logs and checkpoints
+logs/
