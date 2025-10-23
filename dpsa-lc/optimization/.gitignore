@@ -1,0 +1,19 @@
+# Optimization log files
+optimization_log.csv
+test_log.csv
+
+# Result files
+best_capacity.mat
+optimization_results.png
+
+# MATLAB temporary files
+*.asv
+*.m~
+
+# Data backups
+*.backup
+
+# Test outputs
+test_*.mat
+test_*.csv
+test_*.png
